@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domestic Worker Courses - Empowering Through Education</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css"> <!-- external stylesheet -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY"></script>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">DomesticWorker.Courses</div>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#6-month-courses">6-Month Courses</a></li>
+                    <li><a href="#fee-calculator">Fee Calculator</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="checkout.html" id="checkoutLink" class="btn btn-outline">Cart (<span id="cartCount">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Empowering Domestic Workers Through Education</h1>
+            <p>Transform your skills, unlock new opportunities, and build a brighter future with our specialized courses designed for your success.</p>
+            <a href="#6-month-courses" class="btn">Explore Courses</a>
+            <a href="#fee-calculator" class="btn btn-outline">Calculate Your Fees</a>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Mission: Elevating Lives Through Specialized Training</h2>
+            </div>
+            <div class="mission-content">
+                <p>At Domestic Worker Courses, we believe that education is the key to empowerment. Our mission is to provide high-quality, accessible, and practical training programs that equip domestic workers with the skills and knowledge needed to excel in their careers, improve their earning potential, and gain greater respect and recognition for their invaluable contributions. We are committed to fostering a supportive learning environment that celebrates growth and transforms futures.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Domestic Worker Courses?</h2>
+            </div>
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h3>Expert-Led Training</h3>
+                    <p>Learn from industry professionals with years of experience, ensuring you receive the best practical and theoretical knowledge.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-laptop"></i>
+                    <h3>Flexible Learning Options</h3>
+                    <p>Choose between 6-month in-depth programs or 6-week intensive courses to fit your schedule and learning pace.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-users"></i>
+                    <h3>Supportive Community</h3>
+                    <p>Join a network of fellow learners and alumni, fostering a supportive environment for shared growth and opportunities.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Certification & Recognition</h3>
+                    <p>Receive accredited certificates that boost your professional standing and open doors to better job prospects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6-Month Courses Section -->
+    <section id="6-month-courses" class="courses">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Comprehensive 6-Month Courses</h2>
+                <p>Invest in your future with our in-depth 6-month programs, designed to provide specialized skills and advanced qualifications for a thriving career as a domestic worker. Each course is crafted to empower you with expertise and confidence.</p>
+            </div>
+            <div class="course-grid">
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Advanced Childcare & Early Education</h3>
+                        <p>Comprehensive training in child psychology, early childhood development, safety protocols, and engaging educational activities.</p>
+                        <p class="course-price">Fees: R 7,500</p>
+                        <p><strong>Purpose:</strong> To equip domestic workers with specialized skills for childcare roles, fostering a safe and stimulating environment for children.</p>
+                        <!-- Add-to-cart (data-name and data-price match displayed fee) -->
+                        <a href="#" class="btn curriculum-btn" data-course="childcare">Curriculum Details</a>
+                        <button class="btn add-to-cart" data-name="Advanced Childcare & Early Education" data-price="7500">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Culinary Skills & Nutritional Meal Preparation</h3>
+                        <p>Hands-on training in various cooking techniques, international cuisines, and creating balanced, nutritious meals for diverse dietary needs.</p>
+                        <p class="course-price">Fees: R 7,000</p>
+                        <p><strong>Purpose:</strong> To empower domestic workers to prepare healthy, delicious, and culturally appropriate meals, catering to specific dietary requirements.</p>
+                        <a href="#" class="btn curriculum-btn" data-course="culinary">Curriculum Details</a>
+                        <button class="btn add-to-cart" data-name="Culinary Skills & Nutritional Meal Preparation" data-price="7000">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Professional Home Management & Organization</h3>
+                        <p>Master the art of efficient household operations, including advanced cleaning techniques, inventory management, and schedule optimization.</p>
+                        <p class="course-price">Fees: R 6,800</p>
+                        <p><strong>Purpose:</strong> To develop highly organized and efficient home managers capable of maintaining sophisticated household environments.</p>
+                        <a href="#" class="btn curriculum-btn" data-course="home-management">Curriculum Details</a>
+                        <button class="btn add-to-cart" data-name="Professional Home Management & Organization" data-price="6800">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Personal Assistant & Administrative Support</h3>
+                        <p>Develop skills in scheduling, correspondence, basic accounting, and organizing personal and professional affairs for employers.</p>
+                        <p class="course-price">Fees: R 6,950</p>
+                        <p><strong>Purpose:</strong> To train skilled personal assistants capable of efficiently managing administrative tasks and supporting employers with organizational needs.</p>
+                        <a href="#" class="btn curriculum-btn" data-course="personal-assistant">Curriculum Details</a>
+                        <button class="btn add-to-cart" data-name="Personal Assistant & Administrative Support" data-price="6950">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Elderly Care & Support Services</h3>
+                        <p>Specialized training in assisting elderly individuals with daily living, health monitoring, companionship, and creating a supportive home.</p>
+                        <p class="course-price">Fees: R 7,200</p>
+                        <p><strong>Purpose:</strong> To provide compassionate and professional care for elderly clients, ensuring their comfort, dignity, and well-being.</p>
+                        <a href="#" class="btn curriculum-btn" data-course="elderly-care">Curriculum Details</a>
+                        <button class="btn add-to-cart" data-name="Elderly Care & Support Services" data-price="7200">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Pet Care & Animal Welfare</h3>
+                        <p>Learn about animal behavior, feeding routines, grooming, exercise, and basic health monitoring for common household pets.</p>
+                        <p class="course-price">Fees: R 6,700</p>
+                        <p><strong>Purpose:</strong> To prepare domestic workers for responsible and compassionate pet care, ensuring the well-being and happiness of client animals.</p>
+                        <a href="#" class="btn curriculum-btn" data-course="pet-care">Curriculum Details</a>
+                        <button class="btn add-to-cart" data-name="Pet Care & Animal Welfare" data-price="6700">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fee Calculator Section -->
+    <section id="fee-calculator">
+        <div class="container">
+            <div class="section-title">
+                <h2>Calculate Your Course Fees</h2>
+                <p>Select your desired courses and see the total cost instantly. Plan your learning journey with transparent pricing.</p>
+            </div>
+            
+            <div class="calculator-container">
+                <div class="available-courses">
+                    <h3>Available Courses</h3>
+                    
+                    <div class="calculator-option">
+                        <input type="checkbox" id="option1" data-price="3500" data-name="Advanced Childcare Training">
+                        <label for="option1">
+                            <div class="course-header">
+                                <h4>Advanced Childcare Training</h4>
+                                <div class="price">R3,500</div>
+                            </div>
+                            <p>Comprehensive training in child development, safety protocols, and educational play techniques for children</p>
+                        </label>
+                    </div>
+                    
+                    <div class="calculator-option">
+                        <input type="checkbox" id="option2" data-price="2800" data-name="Professional Housekeeping">
+                        <label for="option2">
+                            <div class="course-header">
+                                <h4>Professional Housekeeping</h4>
+                                <div class="price">R2,800</div>
+                            </div>
+                            <p>Master modern cleaning techniques, organization systems, and home management best practices</p>
+                        </label>
+                    </div>
+                    
+                    <div class="calculator-option">
+                        <input type="checkbox" id="option3" data-price="4200" data-name="Elderly Care & Support">
+                        <label for="option3">
+                            <div class="course-header">
+                                <h4>Elderly Care & Support</h4>
+                                <div class="price">R4,200</div>
+                            </div>
+                            <p>Learn compassionate care techniques, first aid for seniors, mobility assistance, and companionship skills</p>
+                        </label>
+                    </div>
+                    
+                    <div class="calculator-option">
+                        <input type="checkbox" id="option4" data-price="3300" data-name="Pet Care Basics">
+                        <label for="option4">
+                            <div class="course-header">
+                                <h4>Pet Care Basics</h4>
+                                <div class="price">R3,300</div>
+                            </div>
+                            <p>Basic pet care, feeding schedules, and simple grooming routines</p>
+                        </label>
+                    </div>
+
+                    <div class="calculator-option">
+                        <input type="checkbox" id="option5" data-price="2500" data-name="Basic Home Safety">
+                        <label for="option5">
+                            <div class="course-header">
+                                <h4>Basic Home Safety</h4>
+                                <div class="price">R2,500</div>
+                            </div>
+                            <p>Home safety, emergency preparedness, and first aid basics</p>
+                        </label>
+                    </div>
+
+                    <!-- Proceed to Checkout -->
+                    <div class="calculator-actions">
+                        <button id="proceedCheckout" class="btn">Proceed to Checkout</button>
+                        <button id="clearSelection" class="btn btn-outline">Clear Selection</button>
+                    </div>
+
+                    <div class="summary" id="calculatorSummary">
+                        <h3>Selection Summary</h3>
+                        <ul class="summary-list" id="summaryList">
+                            <!-- Items added dynamically -->
+                        </ul>
+                        <div class="final-total" id="calculatorTotal">Total: R0</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>We'd love to hear from you! Whether you have questions, feedback, or need assistance, feel free to reach out.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-details">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>123 Domestic Worker St, EduCity, EC 12345</p>
+                    </div>
+                    <div class="contact-details">
+                        <i class="fas fa-phone-alt"></i>
+                        <p>+27 11 123 4567</p>
+                    </div>
+                    <div class="contact-details">
+                        <i class="fas fa-envelope"></i>
+                        <p>info@domesticworker.courses</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="fab fa-facebook-f" title="Facebook" aria-label="Facebook"><span class="sr-only">Facebook</span></a>
+                        <a href="#" class="fab fa-twitter" title="Twitter" aria-label="Twitter"><span class="sr-only">Twitter</span></a>
+                        <a href="#" class="fab fa-instagram" title="Instagram" aria-label="Instagram"><span class="sr-only">Instagram</span></a>
+                        <a href="#" class="fab fa-linkedin-in" title="LinkedIn" aria-label="LinkedIn"><span class="sr-only">LinkedIn</span></a>
+                    </div>
+                    <div id="campusMap" class="campus-map"></div>
+                </div>
+                <div class="contact-form">
+                    <h3>Get in Touch</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                    <div class="success-message" id="contactSuccess">
+                        Thank you! Your message has been sent successfully.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Domestic Worker Courses is dedicated to empowering domestic workers through accessible and high-quality education. Our courses are designed to enhance skills, improve job prospects, and elevate the professional standards of domestic work.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#6-month-courses">6-Month Courses</a></li>
+                        <li><a href="#fee-calculator">Fee Calculator</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Domestic Worker St, EduCity, EC 12345</p>
+                    <p><i class="fas fa-phone-alt"></i> +27 11 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> info@domesticworker.courses</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Domestic Worker Courses. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Course Curriculum -->
+    <div class="modal" id="curriculumModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <h2>Course Curriculum Details</h2>
+            <div id="curriculumContent">
+                <!-- Dynamic content loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Add JS to manage cart and sync UI -->
+    <script src="script.js"></script>
+</body>
+</html>

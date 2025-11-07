@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domestic Worker Courses - Empowering Through Education</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2c6aa1;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 25px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #444;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 16px;
+        }
+        
+        .nav-links a:hover {
+            color: #e67d40;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1584697964358-3e14ca57658b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 0;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            font-weight: 300;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #e67d40;
+            color: white;
+            padding: 14px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px;
+            transition: all 0.3s;
+            border: 2px solid #e67d40;
+            font-size: 1.1rem;
+        }
+        
+        .btn:hover {
+            background-color: #d46a2c;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid white;
+        }
+        
+        .btn-outline:hover {
+            background-color: white;
+            color: #2c6aa1;
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 70px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: #2c6aa1;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background-color: #e67d40;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-title p {
+            max-width: 800px;
+            margin: 20px auto 0;
+            color: #666;
+            font-size: 1.1rem;
+        }
+        
+        /* Mission Section */
+        .mission {
+            background-color: #f0f7ff;
+        }
+        
+        .mission-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #444;
+        }
+        
+        /* Features Section */
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        .feature {
+            flex: 1;
+            min-width: 250px;
+            max-width: 280px;
+            padding: 30px 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .feature:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature i {
+            font-size: 2.5rem;
+            color: #2c6aa1;
+            margin-bottom: 20px;
+        }
+        
+        .feature h3 {
+            color: #2c6aa1;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        .feature p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        /* Courses Section */
+        .courses {
+            background-color: #f0f7ff;
+        }
+        
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        
+        .course-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .course-content {
+            padding: 25px;
+        }
+        
+        .course-content h3 {
+            color: #2c6aa1;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        .course-price {
+            font-weight: bold;
+            color: #e67d40;
+            margin: 15px 0;
+            font-size: 1.3rem;
+        }
+        
+        /* Calculator Section */
+        .calculator-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .available-courses {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .available-courses h3 {
+            color: #2c6aa1;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e67d40;
+        }
+        
+        .course-selector {
+            margin-bottom: 15px;
+            padding: 20px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s;
+        }
+        
+        .course-selector:hover {
+            border-color: #2c6aa1;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .course-info h4 {
+            color: #2c6aa1;
+            margin-bottom: 8px;
+        }
+        
+        .course-info p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        .course-price-select {
+            text-align: right;
+        }
+        
+        .price {
+            font-weight: bold;
+            color: #e67d40;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .select-btn {
+            background-color: #2c6aa1;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .select-btn:hover {
+            background-color: #1f5080;
+        }
+        
+        .summary {
+            flex: 1;
+            min-width: 300px;
+            background-color: #f0f7ff;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #cde0f7;
+        }
+        
+        .summary h3 {
+            color: #2c6aa1;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e67d40;
+        }
+        
+        .summary h4 {
+            color: #2c6aa1;
+            margin: 20px 0 10px;
+        }
+        
+        .summary-list {
+            list-style: none;
+            margin: 15px 0;
+        }
+        
+        .summary-list li {
+            padding: 8px 0;
+            border-bottom: 1px dashed #ddd;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .final-total {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #e67d40;
+            margin: 20px 0;
+            padding-top: 15px;
+            border-top: 2px solid #2c6aa1;
+        }
+        
+        /* CSS-only Calculator */
+        .calculator-options {
+            display: none;
+        }
+        
+        .calculator-option {
+            margin-bottom: 15px;
+        }
+        
+        .calculator-option input[type="checkbox"] {
+            display: none;
+        }
+        
+        .calculator-option label {
+            display: block;
+            padding: 20px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .calculator-option label:hover {
+            border-color: #2c6aa1;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .calculator-option input[type="checkbox"]:checked + label {
+            border-color: #2c6aa1;
+            background-color: #f0f7ff;
+        }
+        
+        .calculator-option .course-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        
+        .calculator-option h4 {
+            color: #2c6aa1;
+            margin: 0;
+        }
+        
+        .calculator-option .price {
+            font-weight: bold;
+            color: #e67d40;
+            font-size: 1.2rem;
+            margin: 0;
+        }
+        
+        .calculator-option p {
+            color: #666;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+        
+        /* Show summary based on checked items */
+        #option1:checked ~ .summary #summary-option1,
+        #option2:checked ~ .summary #summary-option2,
+        #option3:checked ~ .summary #summary-option3,
+        #option4:checked ~ .summary #summary-option4,
+        #option5:checked ~ .summary #summary-option5,
+        #option6:checked ~ .summary #summary-option6 {
+            display: flex;
+        }
+        
+        /* Calculate total based on checked items */
+        #option1:checked ~ .summary #item1,
+        #option2:checked ~ .summary #item2,
+        #option3:checked ~ .summary #item3,
+        #option4:checked ~ .summary #item4,
+        #option5:checked ~ .summary #item5,
+        #option6:checked ~ .summary #item6 {
+            display: block;
+        }
+        
+        /* Calculate total price */
+        #option1:checked ~ .summary .price-1,
+        #option2:checked ~ .summary .price-2,
+        #option3:checked ~ .summary .price-3,
+        #option4:checked ~ .summary .price-4,
+        #option5:checked ~ .summary .price-5,
+        #option6:checked ~ .summary .price-6 {
+            display: inline;
+        }
+        
+        /* Contact Section */
+        .contact {
+            background-color: #f0f7ff;
+        }
+        
+        .contact-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        
+        .contact-info, .contact-form {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .contact-info h3, .contact-form h3 {
+            color: #2c6aa1;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e67d40;
+        }
+        
+        .contact-details {
+            margin-bottom: 30px;
+        }
+        
+        .contact-details p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-details i {
+            color: #2c6aa1;
+            margin-right: 15px;
+            font-size: 1.2rem;
+            width: 25px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background-color: #2c6aa1;
+            color: white;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        
+        .social-links a:hover {
+            background-color: #e67d40;
+            transform: translateY(-3px);
+        }
+        
+        .map-placeholder {
+            background-color: #dde9f8;
+            height: 200px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #2c6aa1;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        
+        form {
+            display: grid;
+            gap: 20px;
+        }
+        
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        label {
+            margin-bottom: 8px;
+            color: #2c6aa1;
+            font-weight: 500;
+        }
+        
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #2c6aa1;
+            box-shadow: 0 0 0 2px rgba(44, 106, 161, 0.2);
+        }
+        
+        textarea {
+            height: 150px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background-color: #e67d40;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: background-color 0.3s;
+        }
+        
+        .submit-btn:hover {
+            background-color: #d46a2c;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section {
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 20px;
+            color: #e67d40;
+            font-size: 1.3rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: #e67d40;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #3a4b5c;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .feature, .course-card {
+                min-width: 100%;
+            }
+            
+            .calculator-container {
+                flex-direction: column;
+            }
+        }
+        
+        /* Hidden elements for CSS calculator */
+        .summary-item {
+            display: none;
+        }
+        
+        .price-element {
+            display: none;
+        }
+        
+        #no-selection {
+            display: block;
+        }
+        
+        #option1:checked ~ .summary #no-selection,
+        #option2:checked ~ .summary #no-selection,
+        #option3:checked ~ .summary #no-selection,
+        #option4:checked ~ .summary #no-selection,
+        #option5:checked ~ .summary #no-selection,
+        #option6:checked ~ .summary #no-selection {
+            display: none;
+        }
+        
+        /* Calculate total */
+        .total-amount::before {
+            content: "R0";
+        }
+        
+        #option1:checked ~ .summary .total-amount::before {
+            content: "R3,500";
+        }
+        
+        #option2:checked ~ .summary .total-amount::before {
+            content: "R2,800";
+        }
+        
+        #option3:checked ~ .summary .total-amount::before {
+            content: "R4,200";
+        }
+        
+        #option4:checked ~ .summary .total-amount::before {
+            content: "R1,800";
+        }
+        
+        #option5:checked ~ .summary .total-amount::before {
+            content: "R1,200";
+        }
+        
+        #option6:checked ~ .summary .total-amount::before {
+            content: "R1,500";
+        }
+        
+        /* Multiple selections */
+        #option1:checked ~ #option2:checked ~ .summary .total-amount::before {
+            content: "R6,300";
+        }
+        
+        #option1:checked ~ #option3:checked ~ .summary .total-amount::before {
+            content: "R7,700";
+        }
+        
+        /* Add more combinations as needed */
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">DomesticWorker.Courses</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#6-month-courses">6-Month Courses</a></li>
+                    <li><a href="#6-week-courses">6-Week Courses</a></li>
+                    <li><a href="#fee-calculator">Fee Calculator</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Empowering Domestic Workers Through Education</h1>
+            <p>Transform your skills, unlock new opportunities, and build a brighter future with our specialized courses designed for your success.</p>
+            <a href="#6-month-courses" class="btn">Explore Courses</a>
+            <a href="#fee-calculator" class="btn btn-outline">Calculate Your Fees</a>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Mission: Elevating Lives Through Specialized Training</h2>
+            </div>
+            <div class="mission-content">
+                <p>At Domestic Worker Courses, we believe that education is the key to empowerment. Our mission is to provide high-quality, accessible, and practical training programs that equip domestic workers with the skills and knowledge needed to excel in their careers, improve their earning potential, and gain greater respect and recognition for their invaluable contributions. We are committed to fostering a supportive learning environment that celebrates growth and transforms futures.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Domestic Worker Courses?</h2>
+            </div>
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h3>Expert-Led Training</h3>
+                    <p>Learn from industry professionals with years of experience, ensuring you receive the best practical and theoretical knowledge.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-laptop"></i>
+                    <h3>Flexible Learning Options</h3>
+                    <p>Choose between 6-month in-depth programs or 6-week intensive courses to fit your schedule and learning pace.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-users"></i>
+                    <h3>Supportive Community</h3>
+                    <p>Join a network of fellow learners and alumni, fostering a supportive environment for shared growth and opportunities.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Certification & Recognition</h3>
+                    <p>Receive accredited certificates that boost your professional standing and open doors to better job prospects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6-Month Courses Section -->
+    <section id="6-month-courses" class="courses">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Comprehensive 6-Month Courses</h2>
+                <p>Invest in your future with our in-depth 6-month programs, designed to provide specialized skills and advanced qualifications for a thriving career as a domestic worker. Each course is crafted to empower you with expertise and confidence.</p>
+            </div>
+            <div class="course-grid">
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Advanced Childcare & Early Education</h3>
+                        <p>Comprehensive training in child psychology, early childhood development, safety protocols, and engaging educational activities.</p>
+                        <p class="course-price">Fees: R 7,500</p>
+                        <p><strong>Purpose:</strong> To equip domestic workers with specialized skills for childcare roles, fostering a safe and stimulating environment for children.</p>
+                        <a href="#" class="btn">Curriculum Details</a>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Culinary Skills & Nutritional Meal Preparation</h3>
+                        <p>Hands-on training in various cooking techniques, international cuisines, and creating balanced, nutritious meals for diverse dietary needs.</p>
+                        <p class="course-price">Fees: R 7,000</p>
+                        <p><strong>Purpose:</strong> To empower domestic workers to prepare healthy, delicious, and culturally appropriate meals, catering to specific dietary requirements.</p>
+                        <a href="#" class="btn">Curriculum Details</a>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Professional Home Management & Organization</h3>
+                        <p>Master the art of efficient household operations, including advanced cleaning techniques, inventory management, and schedule optimization.</p>
+                        <p class="course-price">Fees: R 6,800</p>
+                        <p><strong>Purpose:</strong> To develop highly organized and efficient home managers capable of maintaining sophisticated household environments.</p>
+                        <a href="#" class="btn">Curriculum Details</a>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Personal Assistant & Administrative Support</h3>
+                        <p>Develop skills in scheduling, correspondence, basic accounting, and organizing personal and professional affairs for employers.</p>
+                        <p class="course-price">Fees: R 6,950</p>
+                        <p><strong>Purpose:</strong> To train skilled personal assistants capable of efficiently managing administrative tasks and supporting employers with organizational needs.</p>
+                        <a href="#" class="btn">Curriculum Details</a>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Elderly Care & Support Services</h3>
+                        <p>Specialized training in assisting elderly individuals with daily living, health monitoring, companionship, and creating a supportive home.</p>
+                        <p class="course-price">Fees: R 7,200</p>
+                        <p><strong>Purpose:</strong> To provide compassionate and professional care for elderly clients, ensuring their comfort, dignity, and well-being.</p>
+                        <a href="#" class="btn">Curriculum Details</a>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-content">
+                        <h3>Pet Care & Animal Welfare</h3>
+                        <p>Learn about animal behavior, feeding routines, grooming, exercise, and basic health monitoring for common household pets.</p>
+                        <p class="course-price">Fees: R 6,700</p>
+                        <p><strong>Purpose:</strong> To prepare domestic workers for responsible and compassionate pet care, ensuring the well-being and happiness of client animals.</p>
+                        <a href="#" class="btn">Curriculum Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fee Calculator Section -->
+    <section id="fee-calculator">
+        <div class="container">
+            <div class="section-title">
+                <h2>Calculate Your Course Fees</h2>
+                <p>Unlock the best value for your education! Select your desired courses and see how discounts apply instantly. Plan your learning journey with transparent pricing.</p>
+            </div>
+            
+            <div class="calculator-container">
+                <div class="available-courses">
+                    <h3>Available Courses</h3>
+                    
+                    <div class="calculator-options">
+                        <div class="calculator-option">
+                            <input type="checkbox" id="option1">
+                            <label for="option1">
+                                <div class="course-header">
+                                    <h4>Advanced Childcare Training</h4>
+                                    <div class="price">R3,500</div>
+                                </div>
+                                <p>Comprehensive training in child development, safety protocols, and educational play techniques for children</p>
+                            </label>
+                        </div>
+                        
+                        <div class="calculator-option">
+                            <input type="checkbox" id="option2">
+                            <label for="option2">
+                                <div class="course-header">
+                                    <h4>Professional Housekeeping</h4>
+                                    <div class="price">R2,800</div>
+                                </div>
+                                <p>Master modern cleaning techniques, organization systems, and home management best practices</p>
+                            </label>
+                        </div>
+                        
+                        <div class="calculator-option">
+                            <input type="checkbox" id="option3">
+                            <label for="option3">
+                                <div class="course-header">
+                                    <h4>Elderly Care & Support</h4>
+                                    <div class="price">R4,200</div>
+                                </div>
+                                <p>Learn compassionate care techniques, first aid for seniors, mobility assistance, and companionship skills</p>
+                            </label>
+                        </div>
+                        
+                        <div class="calculator-option">
+                            <input type="checkbox" id="option4">
+                            <label for="option4">
+                                <div class="course-header">
+                                    <h4>Basic Cooking Skills</h4>
+                                    <div class="price">R1,800</div>
+                                </div>
+                                <p>Foundational cooking techniques, meal planning, and food hygiene for preparing delicious and healthy family meals</p>
+                            </label>
+                        </div>
+                        
+                        <div class="calculator-option">
+                            <input type="checkbox" id="option5">
+                            <label for="option5">
+                                <div class="course-header">
+                                    <h4>Gardening Fundamentals</h4>
+                                    <div class="price">R1,200</div>
+                                </div>
+                                <p>Introduction to plant care, basic landscaping, soil management, and maintaining a beautiful garden space</p>
+                            </label>
+                        </div>
+                        
+                        <div class="calculator-option">
+                            <input type="checkbox" id="option6">
+                            <label for="option6">
+                                <div class="course-header">
+                                    <h4>Pet Care Essentials</h4>
+                                    <div class="price">R1,500</div>
+                                </div>
+                                <p>Understanding pet behavior, basic grooming, feeding routines, and ensuring the well-being of household pets</p>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="summary">
+                    <h3>Your Summary</h3>
+                    <h4>Your Estimate</h4>
+                    <p>Breakdown of your selected courses</p>
+                    
+                    <ul class="summary-list">
+                        <li id="no-selection">Select courses to see your estimate.</li>
+                        <li class="summary-item" id="summary-option1">Advanced Childcare Training <span>R3,500</span></li>
+                        <li class="summary-item" id="summary-option2">Professional Housekeeping <span>R2,800</span></li>
+                        <li class="summary-item" id="summary-option3">Elderly Care & Support <span>R4,200</span></li>
+                        <li class="summary-item" id="summary-option4">Basic Cooking Skills <span>R1,800</span></li>
+                        <li class="summary-item" id="summary-option5">Gardening Fundamentals <span>R1,200</span></li>
+                        <li class="summary-item" id="summary-option6">Pet Care Essentials <span>R1,500</span></li>
+                    </ul>
+                    
+                    <div class="final-total">Final Total: <span class="total-amount">R0</span></div>
+                    <a href="#" class="btn">Proceed to Enrollment</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get in Touch</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Our Details</h3>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Learning Lane, Johannesburg, 2000, South Africa</p>
+                        <p><i class="fas fa-phone"></i> +27 11 555 1234</p>
+                        <p><i class="fas fa-envelope"></i> info@domesticworker.courses</p>
+                    </div>
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                    <h3>Our Locations</h3>
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i> Map integration placeholder for Johannesburg locations.
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Courses</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">6-Month Courses</a></li>
+                        <li><a href="#">6-Week Courses</a></li>
+                        <li><a href="#">Certification</a></li>
+                        <li><a href="#">Learning Paths</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Payment Options</a></li>
+                        <li><a href="#">Student Portal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Domestic Worker Courses. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
